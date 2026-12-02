@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>لجنة زكاة الكوم الطويل — معاً نصنع الأثر</title>
+<meta name="description" content="لجنة زكاة الكوم الطويل — بوابتكم للخير وجسركم لإيصال الزكاة والصدقات لمستحقيها بكل أمانة وشفافية منذ 1995. كفالة أيتام، علاج مرضى، شنط غذائية، وصلات مياه." />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="لجنة زكاة الكوم الطويل" />
+<meta property="og:description" content="معاً نصنع الأثر — زكاتك وصدقتك توصل لمستحقيها بأمانة وشفافية. فودافون كاش: 01006635388" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --bg:#06231a; --bg2:#0a3125; --card:rgba(255,255,255,.05); --line:rgba(255,255,255,.1);
+    --gold:#d4af37; --gold2:#f1d27a; --green:#2ecc71; --text:#f2f6f1; --muted:#a9c2b4;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Tajawal',system-ui,sans-serif;background:var(--bg);color:var(--text);overflow-x:hidden}
+  body::before{content:"";position:fixed;inset:0;background:
+    radial-gradient(760px 460px at 90% -5%, rgba(212,175,55,.13), transparent 60%),
+    radial-gradient(820px 520px at -10% 25%, rgba(20,110,76,.35), transparent 60%),
+    linear-gradient(180deg,var(--bg2),var(--bg));z-index:-3}
+  .aurora{position:fixed;border-radius:50%;filter:blur(100px);z-index:-2;opacity:.4;pointer-events:none}
+  .a1{width:480px;height:480px;background:#14532d;top:-140px;left:-100px;animation:dr1 18s ease-in-out infinite alternate}
+  .a2{width:420px;height:420px;background:rgba(212,175,55,.45);bottom:-150px;right:-90px;animation:dr2 22s ease-in-out infinite alternate}
+  @keyframes dr1{from{transform:translate(0,0)}to{transform:translate(80px,55px)}}
+  @keyframes dr2{from{transform:translate(0,0)}to{transform:translate(-70px,-60px)}}
+  .pattern{position:fixed;inset:0;z-index:-1;opacity:.05;pointer-events:none;background-image:radial-gradient(rgba(241,210,122,.7) 1px, transparent 1.6px);background-size:30px 30px}
+  .ticker{background:linear-gradient(90deg,#0d3b2a,#0a3125);border-bottom:1px solid rgba(212,175,55,.35);overflow:hidden;padding:9px 0}
+  .ticker-track{display:flex;gap:56px;width:max-content;animation:tick 30s linear infinite;font-size:14px;font-weight:700;color:var(--gold2);white-space:nowrap}
+  @keyframes tick{from{transform:translateX(0)}to{transform:translateX(50%)}}
+  header{position:sticky;top:0;z-index:40;background:rgba(6,35,26,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .nav{max-width:1120px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+  .brand{display:flex;align-items:center;gap:12px}
+  .emblem{width:48px;height:48px;border-radius:14px;background:linear-gradient(145deg,#0e4d33,#083322);border:1px solid rgba(212,175,55,.55);display:grid;place-items:center;font-size:24px}
+  .brand b{font-size:18px;display:block;line-height:1.2}
+  .brand small{color:var(--gold2);font-size:12px}
+  .links{display:flex;gap:20px;font-size:14.5px;font-weight:700}
+  .links a{color:var(--muted);text-decoration:none;transition:.2s}
+  .links a:hover{color:var(--gold2)}
+  .donate-btn{background:linear-gradient(92deg,var(--gold),#b8912a);color:#141414;padding:10px 20px;border-radius:12px;font-weight:800;text-decoration:none;font-size:14.5px;transition:.2s}
+  .donate-btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(212,175,55,.3)}
+  @media(max-width:760px){.links{display:none}}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  .hero{text-align:center;padding:64px 20px 30px;max-width:860px;margin:0 auto}
+  .verse{font-family:'Amiri',serif;font-size:clamp(21px,3.4vw,30px);color:var(--gold2);line-height:2}
+  .hero h1{font-size:clamp(32px,5.6vw,54px);font-weight:900;line-height:1.35;margin-top:16px}
+  .hero h1 span{background:linear-gradient(92deg,var(--gold),var(--gold2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero p{color:var(--muted);font-size:17.5px;line-height:1.95;margin-top:16px}
+  .cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+  .btn{padding:14px 26px;border-radius:14px;font-weight:800;font-size:15.5px;text-decoration:none;transition:.22s;display:inline-flex;gap:9px;align-items:center;border:1px solid transparent;cursor:pointer;font-family:inherit}
+  .btn-gold{background:linear-gradient(92deg,var(--gold),#b8912a);color:#141414}
+  .btn-gold:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(212,175,55,.3)}
+  .btn-ghost{background:var(--card);border-color:var(--line);color:var(--text)}
+  .btn-ghost:hover{border-color:rgba(212,175,55,.5);transform:translateY(-2px)}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;max-width:900px;margin:44px auto 0}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 14px}
+  .stat b{font-size:30px;color:var(--gold2);display:block}
+  .stat small{color:var(--muted);font-size:13.5px}
+  section{padding:56px 0 8px}
+  .sec-head{text-align:center;max-width:640px;margin:0 auto 30px}
+  .sec-head h2{font-size:clamp(24px,3.6vw,34px);font-weight:900}
+  .sec-head h2 span{color:var(--gold2)}
+  .sec-head p{color:var(--muted);margin-top:8px;line-height:1.9}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+  .proj{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;transition:.25s;position:relative;overflow:hidden}
+  .proj:hover{transform:translateY(-4px);border-color:rgba(212,175,55,.5)}
+  .proj .ic{font-size:34px;margin-bottom:12px}
+  .proj h3{font-size:18px;margin-bottom:8px}
+  .proj p{color:var(--muted);font-size:14.5px;line-height:1.9}
+  .cost{margin-top:14px;display:inline-block;background:rgba(212,175,55,.12);border:1px solid rgba(212,175,55,.4);color:var(--gold2);font-weight:800;font-size:13.5px;padding:6px 13px;border-radius:999px}
+  .donate-box{max-width:720px;margin:0 auto;background:linear-gradient(160deg,rgba(212,175,55,.13),rgba(255,255,255,.04));border:1px solid rgba(212,175,55,.45);border-radius:24px;padding:32px 26px;text-align:center}
+  .donate-box h3{font-size:22px;margin-bottom:6px}
+  .donate-box p{color:var(--muted);line-height:1.9;font-size:15px}
+  .cash-num{font-size:clamp(26px,5vw,38px);font-weight:900;letter-spacing:2px;margin:18px 0 6px;direction:ltr}
+  .calc{max-width:720px;margin:22px auto 0;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:28px 26px}
+  .calc h3{text-align:center;font-size:20px;margin-bottom:6px}
+  .calc p{text-align:center;color:var(--muted);font-size:14.5px;line-height:1.9}
+  .calc-row{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+  .calc input{flex:1;min-width:200px;background:rgba(0,0,0,.3);border:1px solid var(--line);border-radius:13px;padding:14px 16px;color:var(--text);font-family:inherit;font-size:17px;font-weight:700}
+  .calc input:focus{outline:none;border-color:var(--gold)}
+  .calc-result{text-align:center;margin-top:18px;font-size:17px}
+  .calc-result b{color:var(--gold2);font-size:24px}
+  .blood{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+  .btype{background:var(--card);border:1px solid var(--line);color:var(--text);font-family:inherit;font-weight:900;font-size:17px;padding:13px 22px;border-radius:14px;cursor:pointer;transition:.2s;direction:ltr}
+  .btype:hover,.btype.active{border-color:var(--gold);color:var(--gold2);background:rgba(212,175,55,.1)}
+  .blood-info{max-width:640px;margin:18px auto 0;text-align:center;background:rgba(0,0,0,.25);border:1px dashed rgba(212,175,55,.4);border-radius:16px;padding:18px;color:var(--muted);line-height:1.95;font-size:15px}
+  .blood-info b{color:var(--gold2)}
+  .partners{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .partner{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:11px 22px;font-weight:800;font-size:14.5px}
+  .faq{max-width:780px;margin:0 auto}
+  details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin-bottom:12px}
+  summary{cursor:pointer;font-weight:800;font-size:16px}
+  details p{color:var(--muted);line-height:1.95;margin-top:10px;font-size:15px}
+  .board{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+  .member{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;text-align:center;transition:.22s}
+  .member:hover{transform:translateY(-3px);border-color:rgba(212,175,55,.5)}
+  .avatar{width:58px;height:58px;margin:0 auto 12px;border-radius:50%;background:linear-gradient(145deg,#0e4d33,#083322);border:1px solid rgba(212,175,55,.55);display:grid;place-items:center;font-size:24px;font-weight:900;color:var(--gold2)}
+  .member h3{font-size:16px;margin-bottom:4px}
+  .member small{color:var(--gold2);font-weight:700;font-size:13px}
+  .m-actions{display:flex;gap:8px;justify-content:center;margin-top:14px}
+  .m-actions a{flex:1;padding:9px 6px;border-radius:10px;font-size:13.5px;font-weight:800;text-decoration:none;text-align:center}
+  .call{background:rgba(46,204,113,.13);border:1px solid rgba(46,204,113,.4);color:#7be495}
+  .wa{background:rgba(37,211,102,.1);border:1px solid rgba(37,211,102,.35);color:#8bf0ae}
+  footer{margin-top:64px;border-top:1px solid var(--line);padding:30px 20px 40px;text-align:center;color:var(--muted);font-size:14px;line-height:2}
+  footer b{color:var(--gold2)}
+  .toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,80px);background:#0d3b2a;border:1px solid rgba(212,175,55,.55);color:var(--text);padding:12px 22px;border-radius:12px;font-weight:700;font-size:14.5px;opacity:0;transition:.35s;z-index:60;pointer-events:none}
+  .toast.show{transform:translate(-50%,0);opacity:1}
+  .reveal{opacity:0;transform:translateY(18px);transition:.7s cubic-bezier(.2,.7,.3,1)}
+  .reveal.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+<div class="aurora a1"></div><div class="aurora a2"></div><div class="pattern"></div>
+
+<div class="ticker"><div class="ticker-track" id="ticker"></div></div>
+
+<header>
+  <div class="nav">
+    <div class="brand">
+      <div class="emblem">☪</div>
+      <div><b>لجنة زكاة الكوم الطويل</b><small>مشهرة رسميًا منذ عام 1995</small></div>
+    </div>
+    <nav class="links">
+      <a href="#projects">مشروعاتنا</a>
+      <a href="#calc">حاسبة الزكاة</a>
+      <a href="#blood">تبرع بالدم</a>
+      <a href="#faq">أسئلة شائعة</a>
+      <a href="#board">مجلس الإدارة</a>
+    </nav>
+    <a class="donate-btn" href="#donate">تبرع الآن ❤</a>
+  </div>
+</header>
+
+<div class="hero reveal">
+  <div class="verse">﴿ مَن ذَا الَّذِي يُقْرِضُ اللَّهَ قَرْضًا حَسَنًا فَيُضَاعِفَهُ لَهُ ﴾</div>
+  <h1>معاً نصنع الأثر في <span>الكوم الطويل</span></h1>
+  <p>بوابتكم للخير وجسركم لإيصال الزكاة والصدقات لمستحقيها بكل أمانة وشفافية. نساهم في دعم الأسر المتعففة ورسم البسمة على وجوه المحتاجين.</p>
+  <div class="cta">
+    <a class="btn btn-gold" href="#donate">💚 تبرع الآن</a>
+    <a class="btn btn-ghost" href="#calc">🧮 احسب زكاتك</a>
+  </div>
+  <div class="stats">
+    <div class="stat"><b><span class="count" data-to="30">0</span>+</b><small>عامًا من الخبرة والعطاء المتواصل</small></div>
+    <div class="stat"><b><span class="count" data-to="5">0</span></b><small>مشروعات خيرية رئيسية على مدار العام</small></div>
+    <div class="stat"><b><span class="count" data-to="100">0</span>%</b><small>من التبرعات لأسر القرية المستحقة</small></div>
+    <div class="stat"><b>1995</b><small>عام الإشهار الرسمي للجنة</small></div>
+  </div>
+</div>
+
+<div class="wrap">
+  <section id="projects" class="reveal">
+    <div class="sec-head"><h2>مشروعات <span>الخير</span></h2><p>زكاتك وصدقتك تتحول إلى أثر حقيقي في حياة أسر القرية، طوال العام.</p></div>
+    <div class="grid">
+      <div class="proj"><div class="ic">🧒</div><h3>كفالة أيتام شهريًا</h3><p>تأمين النفقات المعيشية الأساسية للأطفال الأيتام داخل القرية لحمايتهم وضمان استقرارهم.</p><span class="cost">تكلفة المشروع: 8,000 جنيه شهريًا</span></div>
+      <div class="proj"><div class="ic">💊</div><h3>علاج مرضى شهريًا</h3><p>توفير الأدوية الدورية للمصابين بالأمراض المزمنة والمساعدة في تكاليف العمليات الحرجة.</p><span class="cost">تكلفة المشروع: 20,000 جنيه شهريًا</span></div>
+      <div class="proj"><div class="ic">🧺</div><h3>شنط بنك طعام شهريًا</h3><p>توفير السلال الغذائية المتكاملة شهريًا للأسر المستورة لضمان حياة كريمة.</p><span class="cost">تكلفة المشروع: 15,000 جنيه شهريًا</span></div>
+      <div class="proj"><div class="ic">💍</div><h3>مساعدة زواج الأيتام والفقراء</h3><p>المساهمة في تجهيز العرائس من الأيتام والأسر الأكثر احتياجًا لتأسيس حياة أسرية كريمة ومستقرة.</p></div>
+      <div class="proj"><div class="ic">🚰</div><h3>توصيل وصلات مياه</h3><p>توصيل مياه الشرب النقية لمنازل الأسر المتعففة لضمان بيئة صحية وشريان حياة نظيف وآمن.</p></div>
+      <div class="proj"><div class="ic">🩸</div><h3>دعم حالات الدم الطارئة</h3><p>تنسيق متطوعي التبرع بالدم داخل القرية لإنقاذ حالات العمليات الحرجة في الوقت المناسب.</p></div>
+    </div>
+  </section>
+
+  <section id="donate" class="reveal">
+    <div class="sec-head"><h2>تبرع <span>الآن</span></h2><p>تبرعك بـ 2.5% من مالك يحمي أسرة متعففة ويفتح لها باب حياة كريمة.</p></div>
+    <div class="donate-box">
+      <h3>📱 فودافون كاش</h3>
+      <p>اضغط على الرقم لنسخه والتحويل الفوري من محفظتك</p>
+      <div class="cash-num">01006635388</div>
+      <button class="btn btn-gold" id="copyCash">📋 نسخ الرقم</button>
+      <p style="margin-top:14px">أو سلّم تبرعك العيني أو النقدي مباشرة بمقر اللجنة أو لأي عضو من مجلس الإدارة بالأسفل.</p>
+    </div>
+  </section>
+
+  <section id="calc" class="reveal">
+    <div class="calc">
+      <h3>🧮 حاسبة الزكاة الذكية</h3>
+      <p>أدخل إجمالي المبلغ الذي تملكه لحساب قيمة الزكاة الواجبة فورًا (2.5%)</p>
+      <div class="calc-row">
+        <input type="number" id="zakatInput" placeholder="أدخل المبلغ بالجنيه المصري" min="0" />
+        <button class="btn btn-gold" id="zakatBtn">احسب</button>
+      </div>
+      <div class="calc-result" id="zakatResult"></div>
+    </div>
+  </section>
+
+  <section id="blood" class="reveal">
+    <div class="sec-head"><h2>دليل المتطوعين <span>للتبرع بالدم</span></h2><p>اضغط على فصيلة الدم لمعرفة حالة المتطوعين الجاهزين للحالات الطارئة بالقرية.</p></div>
+    <div class="blood" id="bloodTypes"></div>
+    <div class="blood-info" id="bloodInfo">اختر فصيلة دم لعرض التفاصيل…</div>
+  </section>
+
+  <section class="reveal">
+    <div class="sec-head"><h2>شركاء <span>الخير</span></h2></div>
+    <div class="partners">
+      <span class="partner">🤝 هيئة الإغاثة العالمية</span>
+      <span class="partner">🍞 بنك الطعام المصري</span>
+      <span class="partner">🇪🇬 مؤسسة مصر الخير</span>
+    </div>
+  </section>
+
+  <section id="faq" class="reveal">
+    <div class="sec-head"><h2>أسئلة <span>شائعة</span></h2></div>
+    <div class="faq">
+      <details><summary>هل تذهب أموال الزكاة لمستحقيها داخل القرية فقط؟</summary><p>نعم، الأولوية المطلقة للجنة هي سد احتياجات الأسر المتعففة والمستحقة داخل قرية الكوم الطويل والنطاق المحيط بها لضمان التكافل الاجتماعي المباشر بين أهل القرية.</p></details>
+      <details><summary>كيف يتم التأكد من استحقاق الحالات المسجلة؟</summary><p>تقوم اللجنة بعمل بحث اجتماعي وتنسيقي ميداني شامل وصارم لكل حالة لضمان وصول أموال المتبرعين والزكاة لمن هم أكثر احتياجًا وبكل أمانة وشفافية.</p></details>
+      <details><summary>كيف يمكنني المساهمة بالتبرعات العينية؟</summary><p>يمكنكم التواصل مباشرة مع أي عضو من أعضاء مجلس الإدارة الموضحين في الأسفل، أو زيارة مقر اللجنة لتسليم الصدقات العينية مثل الملابس والمواد الغذائية.</p></details>
+    </div>
+  </section>
+
+  <section id="board" class="reveal">
+    <div class="sec-head"><h2>مجلس <span>الإدارة</span></h2><p>تواصل مع أي عضو للاستفسار أو تسليم التبرعات.</p></div>
+    <div class="board" id="boardGrid"></div>
+  </section>
+</div>
+
+<footer>
+  <b>لجنة زكاة الكوم الطويل</b> — مشهرة رسميًا منذ عام 1995<br />
+  زكاتك أمانة… ونحن جسرها لمستحقيها 🤲<br />
+  <a href="#" id="shareWa" style="color:var(--gold2);font-weight:800;text-decoration:none">📤 انشر تؤجر — شارك عبر واتساب</a>
+</footer>
+
+<div class="toast" id="toast">تم نسخ رقم فودافون كاش بنجاح ✓</div>
+
+<script>
+  var notes = [
+    '✦ تنويه هام: بدأ تسجيل الأسر المستحقة لشنط الوجبات والمواد الغذائية بمقر اللجنة',
+    '✦ نداء عاجل: مطلوب متبرعين بفصائل دم نادرة لدعم حالات العمليات الحرجة بالقرية',
+    '✦ تبرعك بـ 2.5% من مالك يحمي أسرة متعففة ويفتح لها باب حياة كريمة'
+  ];
+  var tick = notes.map(function(n){ return '<span>' + n + '</span>'; }).join('');
+  document.getElementById('ticker').innerHTML = tick + tick;
+
+  function copyNum(num, msg){
+    if (navigator.clipboard) navigator.clipboard.writeText(num);
+    var t = document.getElementById('toast');
+    t.textContent = msg; t.classList.add('show');
+    setTimeout(function(){ t.classList.remove('show'); }, 2000);
+  }
+  document.getElementById('copyCash').addEventListener('click', function(){ copyNum('01006635388', 'تم نسخ رقم فودافون كاش بنجاح ✓'); });
+  document.querySelector('.cash-num').addEventListener('click', function(){ copyNum('01006635388', 'تم نسخ رقم فودافون كاش بنجاح ✓'); });
+
+  function calcZakat(){
+    var v = parseFloat(document.getElementById('zakatInput').value) || 0;
+    var z = v * 0.025;
+    document.getElementById('zakatResult').innerHTML = v > 0
+      ? 'مقدار الزكاة المستحقة هو: <b>' + z.toLocaleString('ar-EG') + '</b> جنيه مصري'
+      : 'من فضلك أدخل مبلغًا صحيحًا';
+  }
+  document.getElementById('zakatBtn').addEventListener('click', calcZakat);
+  document.getElementById('zakatInput').addEventListener('input', calcZakat);
+
+  var bloodData = {
+    'A+':  {s:'available', t:'يوجد متطوعون مسجلون بهذه الفصيلة وجاهزون للحالات الطارئة — تواصل مع اللجنة للتنسيق الفوري.'},
+    'A-':  {s:'unknown',   t:'للاستفسار عن متطوعي هذه الفصيلة أو التسجيل كمتطوع، تواصل مع مجلس إدارة اللجنة.'},
+    'B+':  {s:'available', t:'يوجد متطوعون مسجلون بهذه الفصيلة وجاهزون للحالات الطارئة — تواصل مع اللجنة للتنسيق الفوري.'},
+    'B-':  {s:'unknown',   t:'للاستفسار عن متطوعي هذه الفصيلة أو التسجيل كمتطوع، تواصل مع مجلس إدارة اللجنة.'},
+    'O+':  {s:'available', t:'يوجد متطوعون مسجلون بهذه الفصيلة وجاهزون للحالات الطارئة — تواصل مع اللجنة للتنسيق الفوري.'},
+    'O-':  {s:'unknown',   t:'للاستفسار عن متطوعي هذه الفصيلة أو التسجيل كمتطوع، تواصل مع مجلس إدارة اللجنة.'},
+    'AB+': {s:'unknown',   t:'للاستفسار عن متطوعي هذه الفصيلة أو التسجيل كمتطوع، تواصل مع مجلس إدارة اللجنة.'},
+    'AB-': {s:'needed',    t:'مطلوب متطوعون بهذه الفصيلة النادرة بشكل عاجل — لو فصيلتك AB- سجّل اسمك عند اللجنة وكن سببًا في إنقاذ حياة.'}
+  };
+  var bw = document.getElementById('bloodTypes');
+  Object.keys(bloodData).forEach(function(k){
+    var b = document.createElement('button');
+    b.className = 'btype'; b.textContent = k;
+    b.addEventListener('click', function(){
+      document.querySelectorAll('.btype').forEach(function(x){ x.classList.remove('active'); });
+      b.classList.add('active');
+      var d = bloodData[k];
+      document.getElementById('bloodInfo').innerHTML = 'فصيلة <b>' + k + '</b> — ' + d.t + (d.s === 'available' ? ' <b>✓ متوفر متطوعون</b>' : (d.s === 'needed' ? ' <b>⚠ مطلوب متطوعون</b>' : ''));
+    });
+    bw.appendChild(b);
+  });
+
+  var members = [
+    {n:'أ / أشرف عبدالمعبود الذاهد', r:'رئيس اللجنة', p:'01060440566'},
+    {n:'أ / عصام يوسف مرعي', r:'أمين الصندوق', p:'01095151691'},
+    {n:'م / حسام الدين عباس', r:'عضو اللجنة', p:'01018475854'},
+    {n:'أ / حسام منصور قاسم', r:'عضو اللجنة', p:'01014165283'},
+    {n:'أ / سيد المغازي إسماعيل', r:'عضو اللجنة', p:'01068998109'},
+    {n:'الحاج / فتحي الحشاش', r:'عضو اللجنة', p:'01064904905'},
+    {n:'أ / سالم أبو شعيشع', r:'عضو اللجنة', p:''}
+  ];
+  var bg = document.getElementById('boardGrid');
+  members.forEach(function(m){
+    var div = document.createElement('div');
+    div.className = 'member';
+    var actions = m.p ? '<div class="m-actions"><a class="call" href="tel:+2' + m.p + '">📞 اتصال</a><a class="wa" href="https://wa.me/2' + m.p + '" target="_blank" rel="noopener">💬 واتساب</a></div>' : '';
+    div.innerHTML = '<div class="avatar">' + m.n.replace(/^(أ|م|الحاج) \/ /, '').charAt(0) + '</div><h3>' + m.n + '</h3><small>' + m.r + '</small>' + actions;
+    bg.appendChild(div);
+  });
+
+  document.getElementById('shareWa').addEventListener('click', function(e){
+    e.preventDefault();
+    var text = encodeURIComponent('لجنة زكاة الكوم الطويل — معاً نصنع الأثر 🤲 تبرع الآن: ' + location.href);
+    window.open('https://wa.me/?text=' + text, '_blank');
+  });
+
+  var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting) e.target.classList.add('in'); }); }, {threshold:.1});
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+
+  var cio = new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if (!e.isIntersecting) return;
+      var el = e.target, to = +el.getAttribute('data-to'), cur = 0, step = Math.max(1, Math.round(to / 40));
+      var iv = setInterval(function(){ cur += step; if (cur >= to) { cur = to; clearInterval(iv); } el.textContent = cur.toLocaleString('ar-EG'); }, 35);
+      cio.unobserve(el);
+    });
+  }, {threshold:.4});
+  document.querySelectorAll('.count').forEach(function(el){ cio.observe(el); });
+</script>
+</body>
+</html>
